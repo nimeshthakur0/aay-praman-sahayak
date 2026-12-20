@@ -4,7 +4,7 @@ A Hindi workflow app for the tehsil officers in Uttar Pradesh who verify and iss
 
 - **Live app:** https://aay-praman-sahayak.onrender.com/login
 - **Logins:** `lekhpal`, `ri`, `tehsildar`. The password for all three is `demo@123`. The login page also has one-tap buttons for each role.
-- **Reset:** the **डेमो डेटा रीसेट करें** link on the login page restores the 16 sample applications.
+- **Reset:** the **डेमो डेटा रीसेट करें** link on the login page restores the 17 sample applications.
 
 ## The problem
 
