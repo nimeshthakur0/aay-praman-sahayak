@@ -1,0 +1,65 @@
+# Claude Code
+.claude/skills/
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build output
+dist/
+build/
+out/
+.next/
+coverage/
+
+# Logs and temp files
+logs/
+*.log
+tmp/
+.cache/
+
+# App data
+data/*.db*
+next-env.d.ts
+*.tsbuildinfo
+
+# Playwright
+test-results/
+playwright-report/
+
+# Local Claude Code config
+.claude/
