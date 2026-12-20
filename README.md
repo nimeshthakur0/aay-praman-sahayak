@@ -2,7 +2,7 @@
 
 A Hindi workflow app for the tehsil officers in Uttar Pradesh who verify and issue income certificates (आय प्रमाण पत्र). It takes one application from the Lekhpal's field visit, through the Revenue Inspector's review, to the Tehsildar's decision. AI drafts and checks at every step. The officer makes every decision.
 
-- **Live app:** `<RENDER_URL>`
+- **Live app:** https://aay-praman-sahayak.onrender.com/login
 - **Logins:** `lekhpal`, `ri`, `tehsildar`. The password for all three is `demo@123`. The login page also has one-tap buttons for each role.
 - **Reset:** the **डेमो डेटा रीसेट करें** link on the login page restores the 16 sample applications.
 
